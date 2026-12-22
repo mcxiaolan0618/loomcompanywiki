@@ -16,5 +16,5 @@ const EGOS_INDEX = [
     { id: '于连-告发信',     owner: '于连',   name: '告发信',   level: 'ZAYIN', obtain: '初始' },
     { id: '阿里-万念俱灰',     owner: '阿里',   name: '万念俱灰',   level: 'ZAYIN', obtain: '初始' },
     { id: '伍符-不朽的荣耀与苦难', owner: '伍符', name: '不朽的荣耀与苦难', level: 'ZAYIN', obtain: '初始' },
-    { id: '华生-那一日，我从未料到...', owner: '圣华', name: '那一日，我从未料到...', level: 'ZAYIN', obtain: '初始' },
+    { id: '华生-那一日，我从未料到...', owner: '华生', name: '那一日，我从未料到...', level: 'ZAYIN', obtain: '初始' },
 ];

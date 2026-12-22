@@ -73,10 +73,10 @@ const IDENTITIES_INDEX = [
         supportPassive: { sin: '嫉妒', way: '共鸣', need: '4' }
     },
 
-//圣华
+//华生
 
     {
-        id: 'LCR员工-圣华',
+        id: 'LCR员工-华生',
         rarity: 1,
         extract: '常驻',
         keywords: ['织机公司', 'LCR'],

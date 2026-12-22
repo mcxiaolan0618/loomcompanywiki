@@ -32,7 +32,7 @@
             margin-bottom: 24px;
         }
         .detail-title .owner-links {
-            font-size: 1;
+            font-size: 1rem;
             color: var(--text-dim);
             margin-top: 6px;
         }
@@ -241,6 +241,7 @@
                 <div class="passive-effect" id="passiveEffect"></div>
             </div>
         </div>
+    </div>
 
     <div class="footer">Loom Company 同人维基 · 此为一个镜世界中的故事</div>
 
@@ -346,7 +347,7 @@
         window.switchAwakeStage = function(stage) {
             document.getElementById('awakeDesc').innerHTML = parseStatusEffects(AWAKE_DESC[stage] || '');
             document.querySelectorAll('#awakeTabs .stage-tab').forEach(t => t.classList.remove('active'));
-            const btn = Array.from(document.querySelectorAll('#awakeTabs .stage-tab')).find(t => t.textContent.trim().startsWith(stage));
+            const btn = Array.from(document.querySelectorAll('#awakeTabs .stage-tab')).find(t => t.textContent.trim() === '异想解析阶段' + stage);
             if (btn) btn.classList.add('active');
         };
 
@@ -364,7 +365,7 @@
         window.switchPassiveStage = function(stage) {
             document.getElementById('passiveEffectText').innerHTML = parseStatusEffects(PASSIVE_EFFECTS[stage] || '');
             document.querySelectorAll('#passiveEffect .stage-tab').forEach(t => t.classList.remove('active'));
-            const btn = Array.from(document.querySelectorAll('#passiveEffect .stage-tab')).find(t => t.textContent.trim() === stage);
+            const btn = Array.from(document.querySelectorAll('#passiveEffect .stage-tab')).find(t => t.textContent.trim() === '异想解析阶段' + stage);
             if (btn) btn.classList.add('active');
         };
 
